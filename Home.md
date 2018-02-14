@@ -60,6 +60,10 @@ Detailed orbit around Jupiter:
 IC five:![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_five.png)
 
 
+It's also interesting to see IC5 + IC4 overlayed:
+
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_4%2B5.png)
+
 # Energy:
 
 I was wondering if we could see the energy change on IC4 by Jupiter, so I plotted energy vs distance to Jupiter vs energy, d(energy)/dt, and velocity:
@@ -70,7 +74,8 @@ What we see here is constant energy orbits, with changes of orbital energy when 
 
 ![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/dEnergy_juptier_4.png)
 
-The velocity plot just looks cool:
+The velocity plot just looks cool. The cone centered around one shows the orbits predominantly around the sun. The dark spot at zero shows orbits around Jupiter:
+
 ![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/velocity_juptier_4.png)
 
 
