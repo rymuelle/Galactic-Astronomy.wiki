@@ -15,11 +15,11 @@ https://github.com/rymuelle/Galactic-Astronomy/blob/master/three_body_motion.py#
 
 | Initial Condition | Stable/Horseshoe | Period (in units of problem)|
 |:--|:--|:--
-|1|yes|~120
+|1|yes (with oscillations)|~120/2*pi
 |2|no|n/a
-|3|yes|~125
+|3|yes (with oscillations)|~125/2*pi
 |4|no|n/a
-|5|yes|~125
+|5|yes|~125/2*pi
 
 Note: I am assuming that a relatively closed orbit is considered stable. In which case every horseshoe orbit is stable over 1000 time units. 
 
@@ -29,7 +29,10 @@ The Sun and Jupiter are visualized as yellow and magenta dots where applicable. 
 
 IC one: ![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_one_120.png)
 
-Three has interesting oscillating patterns worth better showing:
+One has interesting oscillating patterns worth better showing:
+
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_one_zoomed_tip.png)
+![](
 
 
 IC two: ![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_two_zoomed.png)
@@ -43,8 +46,38 @@ IC four:![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy
 ![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_four_1000.png)
 
 
+Detailed orbit around Jupiter:
+
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_4_jupiter_zoom_400.png)
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_4_jupiter_zoom_bigger_400.png)
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_4_jupiter_zoom_bigger_1000.png)
+
 IC five:![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_five.png)
 
+
+# Energy:
+
+I was wondering if we could see the energy change on IC4 by Jupiter, so I plotted energy vs distance to Jupiter vs energy, d(energy)/dt, and velocity:
+
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/energy_juptier_4.png)
+
+What we see here is constant energy orbits, with changes of orbital energy when approaching Jupiter. This is more clearly shown by the derivative:
+
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/dEnergy_juptier_4.png)
+
+The velocity plot just looks cool:
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/velocity_juptier_4.png)
+
+
+IC2 is originally bound, but gets kicked from the solar system. The last line here shows it has positive energy:
+
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/energy_juptier_2.png)
+
+The other orbits don't get near Jupiter, and thus don't change energy much:
+
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/dEnergy_juptier_5.png)
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/energy_juptier_5.png)
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/velocity_juptier_5.png)
 
 
 
