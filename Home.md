@@ -25,6 +25,24 @@ Note: I am assuming that a relatively closed orbit is considered stable. In whic
 
 # Plots:
 
+The Sun and Jupiter are visualized as yellow and magenta dots where applicable. Orbits are drawn in translucent red points to better visualize motion and density of orbits. Horseshoe orbits are only visualized with ~1 orbit for clarity. 
+
+IC one: ![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_one_120.png)
+
+
+IC two: ![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_two_zoomed.png)
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_two_full.png)
+ 
+IC three:![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_three.png)
+
+IC four:![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_four_200.png)
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_four_400.png)
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_four_1000.png)
+
+
+IC five:![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_five.png)
+
+
 
 
 //t3: 125.15
