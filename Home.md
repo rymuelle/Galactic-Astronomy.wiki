@@ -82,6 +82,7 @@ The velocity plot just looks cool. The cone centered around one shows the orbits
 IC2 is originally bound, but gets kicked from the solar system. The last line here shows it has positive energy:
 
 ![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/energy_juptier_2.png)
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/energy_juptier_2_log.png)
 
 The other orbits don't get near Jupiter, and thus don't change energy much:
 
