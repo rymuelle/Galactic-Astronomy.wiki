@@ -72,7 +72,7 @@ I was wondering if we could see the energy change on IC4 by Jupiter, so I plotte
 
 What we see here is constant energy orbits, with changes of orbital energy when approaching Jupiter (0 on the y axis). This is more clearly shown by the derivative:
 
-![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/dEnergy_juptier_4_1000.png)
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/dEnergy_juptier_4_log.png)
 
 The velocity plot just looks cool. The cone centered around one shows the orbits predominantly around the sun. The dark spot at zero shows orbits around Jupiter:
 
