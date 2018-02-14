@@ -66,7 +66,7 @@ I was wondering if we could see the energy change on IC4 by Jupiter, so I plotte
 
 ![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/energy_juptier_4.png)
 
-What we see here is constant energy orbits, with changes of orbital energy when approaching Jupiter. This is more clearly shown by the derivative (there is a cut at -50, which is why this looks asymmetrical):
+What we see here is constant energy orbits, with changes of orbital energy when approaching Jupiter. This is more clearly shown by the derivative (there is a cut at -50, which is why this looks asymmetric):
 
 ![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/dEnergy_juptier_4.png)
 
