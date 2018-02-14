@@ -29,11 +29,14 @@ The Sun and Jupiter are visualized as yellow and magenta dots where applicable. 
 
 IC one: ![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_one_120.png)
 
+Three has interesting oscillating patterns worth better showing:
+
 
 IC two: ![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_two_zoomed.png)
 ![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_two_full.png)
  
 IC three:![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_three.png)
+
 
 IC four:![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_four_200.png)
 ![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_four_400.png)
