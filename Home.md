@@ -68,15 +68,15 @@ It's also interesting to see IC5 + IC4 overlayed:
 
 I was wondering if we could see the energy change on IC4 by Jupiter, so I plotted energy vs distance to Jupiter vs energy, d(energy)/dt, and velocity:
 
-![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/energy_juptier_4.png)
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/energy_juptier_4_1000.png)
 
-What we see here is constant energy orbits, with changes of orbital energy when approaching Jupiter. This is more clearly shown by the derivative (there is a cut at -50, which is why this looks asymmetric):
+What we see here is constant energy orbits, with changes of orbital energy when approaching Jupiter (0 on the y axis). This is more clearly shown by the derivative:
 
-![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/dEnergy_juptier_4.png)
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/dEnergy_juptier_4_1000.png)
 
 The velocity plot just looks cool. The cone centered around one shows the orbits predominantly around the sun. The dark spot at zero shows orbits around Jupiter:
 
-![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/velocity_juptier_4.png)
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/velocity_juptier_4_1000.png)
 
 
 IC2 is originally bound, but gets kicked from the solar system. The last line here shows it has positive energy:
