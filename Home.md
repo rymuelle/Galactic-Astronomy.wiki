@@ -2,14 +2,19 @@
 
 Python based Runge-Kutta (4th order) numerical simulation of the three body problem. I originally tried an Euler method, but this clearly is not sufficient.
 
+I also added some energy calculations for fun to see the effect of Jupiter on orbital energy. I am fairly confident it works, but I could have made a mistake. 
+
 Functions used to find derivative:
-https://github.com/rymuelle/Galactic-Astronomy/blob/master/three_body_motion.py#L47
+https://github.com/rymuelle/Galactic-Astronomy/blob/master/three_body_motion.py#L37
 
 Advancing coordinates:
-https://github.com/rymuelle/Galactic-Astronomy/blob/master/three_body_motion.py#L90
+https://github.com/rymuelle/Galactic-Astronomy/blob/master/three_body_motion.py#L154
 
 Initial conditions:
-https://github.com/rymuelle/Galactic-Astronomy/blob/master/three_body_motion.py#L187
+https://github.com/rymuelle/Galactic-Astronomy/blob/master/three_body_motion.py#L282
+
+Energy: https://github.com/rymuelle/Galactic-Astronomy/blob/master/three_body_motion.py#L62
+
 
 # Results table:
 
