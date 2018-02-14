@@ -37,7 +37,7 @@ IC one: ![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy
 One has interesting oscillating patterns worth better showing:
 
 ![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_one_zoomed_tip.png)
-![](
+![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_one_zoomed_x_axis_2000.png)
 
 
 IC two: ![](https://github.com/rymuelle/Galactic-Astronomy/blob/master/output/xy_position_two_zoomed.png)
