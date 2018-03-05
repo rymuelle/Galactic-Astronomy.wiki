@@ -1,24 +1,18 @@
  # Problem 1
 
-![Earth sized, earth orbit, inclination 0](https://www.flickr.com/photos/ryanmueller/25770069717/sizes/o/)
+![earth, far, 0](asfad)
+![earth, far, grazing](asfad)
 
-![Jupiter sized, earth orbit, inclination medium](https://www.flickr.com/photos/ryanmueller/25770069127/sizes/o/)
-
-![Jupiter sized, earth orbit, inclination 0](https://www.flickr.com/photos/ryanmueller/25770069187/sizes/o/)
-
-![Jupiter sized, close orbit, inclination medium](https://www.flickr.com/photos/ryanmueller/25770069247/sizes/o/)
-
-![Jupiter sized, close orbit, inclination 0](https://www.flickr.com/photos/ryanmueller/25770069447/sizes/o/)
-
-![Earth sized, close orbit, inclination grazing](https://www.flickr.com/photos/ryanmueller/25770069847/sizes/o/)
-
-![Earth sized, earth orbit, inclination medium](https://www.flickr.com/photos/ryanmueller/40640917221/sizes/o/)
-
-![Earth sized, earth orbit, inclination grazing](https://www.flickr.com/photos/ryanmueller/25770069627/sizes/o/)
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/ryanmueller/25770069967/in/photostream/" title="Plant_Crossing_planet_size_1.0_orbit_radius_0.1_inclination_-0.0"><img src="https://farm5.staticflickr.com/4772/25770069967_c3cf333c51_z.jpg" width="640" height="480" alt="Plant_Crossing_planet_size_1.0_orbit_radius_0.1_inclination_-0.0"></a><script async src="//embedr.flickr.com/assets/client-code.js" charset="utf-8"></script>
 
 
-![Jupiter sized, earth orbit, inclination grazing](https://www.flickr.com/photos/ryanmueller/39745049115/sizes/o/)
+![jupiter, far, 0](asfad)
+![jupiter, far, grazing](asfad)
 
-![Jupiter sized, close orbit, inclination grazing](https://www.flickr.com/photos/ryanmueller/25770069287/sizes/o/)
+![earth, close, 0](asfad)
+![earth, close, grazing](https://c1.staticflickr.com/5/4654/25770069847_b71a50390a_o.png)
+
+![jupiter, close, 0](asfad)
+![jupiter, close, grazing](asfad)
 
  # Problem 1
