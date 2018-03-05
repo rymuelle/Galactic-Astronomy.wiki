@@ -28,6 +28,7 @@ Burkert at 3 angular momentums (I only let these go a few times so we could bett
 
 
 NFW at 3 angular momentums (I let these go longer so we could see the curves not intersect better):
+
 ![NFW, 1.42](https://c1.staticflickr.com/5/4696/40640927841_db08c46c73_o.png)
 ![NFW, 2.84](https://c1.staticflickr.com/5/4794/40640927771_1dc2a3fdf0_o.png)
 ![NFW, 3.54](https://c1.staticflickr.com/5/4796/40640927491_0724fbf7ee_o.png)
